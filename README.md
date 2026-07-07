@@ -1,75 +1,125 @@
-# React + TypeScript + Vite
+# 🍹 BBS Events
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A white-label, map-first event platform that helps attendees discover what matters next.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+BBS Events is a reusable event platform designed for festivals, conferences, community events, and live entertainment.
 
-## React Compiler
+Instead of displaying a static schedule, BBS Events provides attendees with a real-time, location-aware experience that answers one simple question:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> **What should I do next?**
 
-## Expanding the ESLint configuration
+The platform is designed to be easily branded for different customers by changing configuration files, branding assets, and event data—not application code.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Current Showcase
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**Key West Rum Fest 2026**
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+The first implementation of the BBS Events platform.
 
+---
+
+## Core Features
+
+- 🗺️ Interactive Map
+- 📍 Live Venue Locations
+- ⏱️ Time-Aware Event Engine
+- ⭐ Favorites
+- 🔔 Notifications
+- 🚶 Walking Directions
+- 📱 Mobile-First Design
+- 🌐 Progressive Web App (PWA)
+- 🎨 White-Label Branding
+
+---
+
+## Technology Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Mapbox GL JS
+- Git / GitHub
+
+---
+
+## Running the Project
+
+Install dependencies:
+
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Start the development server:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+npm run dev
+```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Create a production build:
+
+```bash
+npm run build
+```
+
+---
+
+## Project Vision
+
+BBS Events is built as a reusable platform.
+
+Future customers should only need to provide:
+
+- Festival branding
+- Event schedule
+- Venue locations
+- Sponsor information
+
+No application code should require modification.
+
+---
+
+## Project Status
+
+🚧 Active Development
+
+Current Milestone:
+
+**Sprint 3 — Interactive Map**
+
+---
+
+## Roadmap
+
+- ✅ Development Environment
+- ✅ Application Shell
+- 🚧 Interactive Map
+- ⏳ Event Engine
+- ⏳ Timeline Engine
+- ⏳ Notifications
+- ⏳ Organizer Dashboard
+
+---
+
+## Repository Structure
 
 ```
+src/
+public/
+docs/
+```
+
+Additional documentation is available in the **docs** folder.
+
+---
+
+## License
+
+Copyright © Back Beats & Spirits Media LLC
+
+All Rights Reserved.
